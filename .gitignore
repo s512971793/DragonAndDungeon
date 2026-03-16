@@ -1,0 +1,78 @@
+# Unity .gitignore
+
+# Library 目录（自动生成的资源缓存）
+[Ll]ibrary/
+
+# Temp 目录（临时文件）
+[Tt]emp/
+
+# Obj 目录（编译中间文件）
+[Oo]bj/
+
+# Build 目录（构建输出）
+[Bb]uild/
+[Bb]uilds/
+
+# Logs 目录（日志文件）
+[Ll]ogs/
+
+# UserSettings 目录（用户个人设置）
+[Uu]ser[Ss]ettings/
+
+# MemoryCaptures（内存捕获）
+[Mm]emory[Cm]aptures/
+
+# .meta 文件（某些情况下不需要，但 Unity 项目通常需要保留）
+# 保留 .meta 文件！
+
+# Visual Studio / VSCode
+.vs/
+.vscode/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.suo.user
+*.sublime-workspace
+*.sublime-project
+
+# Rider
+.idea/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Unity specific
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.cache
+
+# Auto-generated AssetDatabase
+*.pidb
+*.unityproj
+*.csproj
+*.sln
+
+# Crashlytics
+crashlytics-build.properties
+
+# Plastic SCM (Unity Version Control)
+.plastic/
+
+# NuGet
+packages/
+*.nupkg
+
+# Analytics
+*.log
